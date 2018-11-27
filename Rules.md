@@ -1,0 +1,1 @@
+* New feature should be implemented and reviewed with Pull Request
