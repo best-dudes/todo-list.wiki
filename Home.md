@@ -1,0 +1,7 @@
+Task one
+1. Create index.html file
+2. Setup custom font from https://fonts.google.com/
+3. Setup bootstrap https://getbootstrap.com/
+4. Page should render
+4. 1. Centered Header: 'Welcome to todo list app'
+4. 2. Form with some button submit and input text
