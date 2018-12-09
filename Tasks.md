@@ -5,3 +5,9 @@ Task one
 4. Page should render
 4. 1. Centered Header: 'Welcome to todo list app'
 4. 2. Form with some button submit and input text
+
+Task two
+1. Create js file
+2. Add script tag with this js to index.html file
+3. Create two variable x and y, with values 10 and 20 appropriately
+4. using alert function display sum of this numbers
