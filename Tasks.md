@@ -11,3 +11,11 @@ Task two
 2. Add script tag with this js to index.html file
 3. Create two variable x and y, with values 10 and 20 appropriately
 4. using alert function display sum of this numbers
+
+Task three
+1. Clear js
+2. Create new variable for input
+3. assign input dom element to this varialble
+4. create new variable for button
+5. assign button dom element to this variable
+6. console.log them
