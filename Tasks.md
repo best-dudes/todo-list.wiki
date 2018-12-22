@@ -21,5 +21,6 @@ Task three
 6. console.log them
 
 Task four
-1. Add title to html
-2. Add favicon
+1. Add title to html (As github repo name)
+2. upload custom icon (*.ico extension) to new folder media
+3. Add favicon
