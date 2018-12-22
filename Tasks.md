@@ -19,3 +19,7 @@ Task three
 4. create new variable for button
 5. assign button dom element to this variable
 6. console.log them
+
+Task four
+1. Add title to html
+2. Add favicon
