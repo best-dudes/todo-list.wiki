@@ -24,3 +24,7 @@ Task four
 1. Add title to html (As github repo name)
 2. upload custom icon (*.ico extension) to new folder media
 3. Add favicon
+
+Task five
+1. add new emtpy div tag (after all content)
+2. After user clicks submit button, add new DOM element inside of newly created div tag. Inside of this DOM element put value from input.
