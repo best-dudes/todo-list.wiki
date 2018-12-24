@@ -28,3 +28,9 @@ Task four
 Task five
 1. add new emtpy div tag (after all content)
 2. After user clicks submit button, add new DOM element inside of newly created div tag. Inside of this DOM element put value from input.
+
+Task six
+1. Center everything (add some paddings to left and right)
+2. Change todo item from paragraph to list group https://getbootstrap.com/docs/4.2/components/list-group/
+3. Add delete button in each todo list item (use bootstrap)
+5. On delete button delete clicked button
